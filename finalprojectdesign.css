@@ -1,0 +1,152 @@
+/****
+Author: Olivia Palacio
+Due Date: 12/6/26
+Final Project CSS code
+****/
+*{
+    margin: 0em;
+    padding: 0em;
+    box-sizing: border-box;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+}
+body{
+    padding-top: 1em;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:mistyrose;
+    
+}
+header{
+    width:100%;
+    padding: 1em;
+    text-align: center;
+    & h2{
+        font-size: 150%;
+    }
+    & img{
+        max-width: 70px;
+    }
+    background-image: linear-gradient(45deg, rgb(128, 0, 128) 0%, gold 100%);;
+    background-clip: padding-box;
+    box-sizing: border-box;
+}
+h1{
+    padding:1em;
+}
+p{
+    padding:1em;
+    font-size: 100%;
+}
+aside{
+    flex-basis: 25%;
+    padding-left: 0.5em;
+
+}
+table{
+    & th{
+        font-weight: bold;
+        background-color: plum;
+    }
+    & .left{
+        text-align: left;
+    }
+    & .right{
+        text-align: center;
+    }
+}
+video{
+    max-width: 40%;
+    height:40%;
+}
+.blurb{
+    background-color: #301b30;
+    border-radius: 10px 10px 10px 10px;
+    & h2{
+        color:white;
+        text-align: center;
+        padding-top: 0.5em;
+    }
+    & ul{
+        list-style-type: none;
+        padding: 1em;
+    }
+    & li{
+        padding: 1em;
+    }
+    & p{
+        color:white;
+    }
+    & a{
+        color:white;
+        text-decoration: underline;
+    }
+    & a:hover{
+        color:gold;
+    }
+}
+dl{
+    padding:0.3em;
+}
+dt{
+    font-weight: bold;
+    font-size: 120%;
+}
+section{
+    flex-basis: 50%;
+}
+img{
+    max-width: 20%;
+    height: 20%;
+}
+@media only screen and (max-width:640px){
+    main{
+        display: flex;
+        flex-direction: column;
+    }
+    header{
+        text-align: left;
+        background-color: purple;
+    }
+    & img{
+        display: block;
+        float: left;
+    }
+}
+@media only screen and (min-width:800px){
+    header{
+        text-align: left;
+        padding-left: 2em;
+        background-color: purple;
+    }
+    body{
+        width: 100%;
+        box-align: center;
+    }
+    main{
+        flex-direction:row;
+    }
+    
+}
+@media only screen and (max-width:1000px){
+    header{
+        text-align: left;
+        
+
+    }
+    body{
+        width: 100%;
+        box-align: center;
+    }
+    main{
+        flex-direction:row;
+    }
+    html{
+        background-color: rgb(179, 137, 186);
+        min-height: 100%;
+    }
+    
+    
+}
