@@ -1,0 +1,125 @@
+/****
+Author: Olivia Palacio
+Due Date: 12/6/26
+Final Project CSS menucode
+****/
+.menu{
+    /*display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;*/
+    background-color: #401a52;
+    /*justify-content: space-evenly;*/
+    position: absolute;
+    left:0;
+    display: none;
+
+}
+#checkbox-toggle{display: none;}
+.menu-btn{
+    display: block;
+    padding: 0.25em;
+    font-size: 24px;
+    color:white;
+}
+.menu-btn::after{content: "\2630";}
+#checkbox-toggle:checked ~ .menu{
+    display: block;
+}
+#checkbox-toggle:checked ~ .menu-btn::after{
+    content: "\2716";
+}
+.navbar{
+    position: relative;
+    background-color: black;
+    
+    & ul{
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        align-items: center;
+        min-height: 3em;
+    }
+    & a{
+        text-decoration: none;
+        color:white;
+        display: block;
+        padding: 1em; 
+        font-size: 95%;
+    }
+    & a:hover,a:focus{
+        background-color: lightgray;
+        color:black;
+    }
+    & a.current{
+        color:orange;
+        font-weight: bold;
+
+    }
+}
+
+
+.menu li:has(.submenu){
+    position: relative;
+    small::after{
+        content:"\25b6";
+        color:white;
+    }
+    &small{
+        margin-left: .25em;
+    }
+    &:hover > .submenu{
+        display: block;
+    }
+}
+.submenu{
+    position: absolute;
+    left:100%;
+    display: none;
+    background-color: black;
+    color: white;
+    top:0;
+}
+.menu li{background-color: #401a52;}
+.menu li:hover{
+    align-self: stretch;
+    background-color: lightgray;
+}
+@media only screen and (min-width: 800px){
+    .menu{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        position: relative;
+    }
+    .menu-btn{display: none;}
+    .menu li:has(.submenu){
+        small::after{
+        content:"\25bc";
+        }
+    }
+    .submenu{
+        top:auto;
+        left:0;
+    }
+}
+@media only screen and (min-width: 1000px){
+    .menu{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        position: relative;
+    }
+    .menu-btn{display: none;}
+    .menu li:has(.submenu){
+
+     small::after{
+        content:"\25bc";
+     }
+    }
+    .submenu{
+        top:auto;
+        left:0;
+    }
+}
